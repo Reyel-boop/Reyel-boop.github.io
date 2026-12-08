@@ -3,7 +3,7 @@
 const projects = [
   {
     name: "Momo Smart",
-    description: "Learning management system used in my classes: courses, quizzes, timed exams, learning games, DepEd grading and report cards, plus a free public library of 300+ lessons.",
+    description: "Learning management system for schools: courses, quizzes, timed exams, learning games, DepEd grading and report cards, plus a free public library of 300+ lessons.",
     tags: ["Next.js", "TypeScript", "PostgreSQL"],
     category: "learning",
     icon: "icons/momo-smart.png",
