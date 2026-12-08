@@ -58,14 +58,163 @@ const projects = [
     code: "https://github.com/Reyel-boop/TLE101stermReview",
   },
   {
-    name: "SVNHS School Hub",
-    description: "All of San Vicente NHS's systems in one place: Aral Math, Aral Read, enrollment, cashiering, accounting, clinic, guidance and HR.",
+    name: "AskReyel (SVNHS School Hub)",
+    description: "One sign-in for all of San Vicente NHS's systems, with Reyel, a friendly AI companion. Opens Momo, Tuon and the 13 school apps below. Installable on phones.",
     tags: ["JavaScript", "Vercel"],
     category: "school",
     icon: "icons/school-hub.png",
     live: "https://school-hub-ten-orcin.vercel.app",
     code: "https://github.com/Reyel-boop/school-hub",
     featured: true,
+  },
+  {
+    name: "Aral Math",
+    description: "ARAL Math for Grades 7–10: help the Bilang Monsters by mastering lessons that follow the ARAL worksheets. Coins, stars and a buddy to dress up; class progress and printable sheets for teachers.",
+    tags: ["AskReyel app", "JavaScript"],
+    category: "school",
+    icon: "",
+    grad: "#06b6d4,#4338ca",
+    live: "https://school-hub-ten-orcin.vercel.app/aralmath/",
+    code: "https://github.com/Reyel-boop/school-hub",
+  },
+  {
+    name: "Aral Reading",
+    description: "ARAL Reading for Grades 7–10: short stories read line by line with a narrator, comprehension questions, and class progress for teachers.",
+    tags: ["AskReyel app", "JavaScript"],
+    category: "school",
+    icon: "",
+    grad: "#ec4899,#9d174d",
+    live: "https://school-hub-ten-orcin.vercel.app/aralread/",
+    code: "https://github.com/Reyel-boop/school-hub",
+  },
+  {
+    name: "Enrollment System",
+    description: "Online enrollment: learners or parents fill out the form, the Registrar checks requirements and assigns sections, and advisers get their class lists.",
+    tags: ["AskReyel app", "JavaScript"],
+    category: "school",
+    icon: "",
+    grad: "#a855f7,#6b21a8",
+    live: "https://school-hub-ten-orcin.vercel.app/enrollment/",
+    code: "https://github.com/Reyel-boop/school-hub",
+  },
+  {
+    name: "Registrar",
+    description: "Document requests: Form 137 (SF10), report card copies, certificates of enrollment and graduation, diplomas and CAV, with a release logbook.",
+    tags: ["AskReyel app", "JavaScript"],
+    category: "school",
+    icon: "",
+    grad: "#d946ef,#86198f",
+    live: "https://school-hub-ten-orcin.vercel.app/registrar/",
+    code: "https://github.com/Reyel-boop/school-hub",
+  },
+  {
+    name: "ID System",
+    description: "School IDs: students and staff apply with a photo, the ID Office approves and prints cards with QR codes, and guards can verify any ID.",
+    tags: ["AskReyel app", "JavaScript"],
+    category: "school",
+    icon: "",
+    grad: "#64748b,#1e293b",
+    live: "https://school-hub-ten-orcin.vercel.app/idsystem/",
+    code: "https://github.com/Reyel-boop/school-hub",
+  },
+  {
+    name: "E-Guidance",
+    description: "Guidance Office: teacher referrals, counseling and Good Moral Certificate requests, session scheduling and private counselor notes.",
+    tags: ["AskReyel app", "JavaScript"],
+    category: "school",
+    icon: "",
+    grad: "#10b981,#0f766e",
+    live: "https://school-hub-ten-orcin.vercel.app/guidance/",
+    code: "https://github.com/Reyel-boop/school-hub",
+  },
+  {
+    name: "E-Clinic",
+    description: "School clinic: clinic passes, visit logs with vital signs, learner health profiles and allergies, and medicine stock.",
+    tags: ["AskReyel app", "JavaScript"],
+    category: "school",
+    icon: "",
+    grad: "#0ea5e9,#0c4a6e",
+    live: "https://school-hub-ten-orcin.vercel.app/clinic/",
+    code: "https://github.com/Reyel-boop/school-hub",
+  },
+  {
+    name: "ICT Concerns",
+    description: "Report computer, internet, printer or account problems. Each concern gets a ticket number and the ICT admin updates its status.",
+    tags: ["AskReyel app", "JavaScript"],
+    category: "school",
+    icon: "",
+    grad: "#f43f5e,#9f1239",
+    live: "https://school-hub-ten-orcin.vercel.app/ict/",
+    code: "https://github.com/Reyel-boop/school-hub",
+  },
+  {
+    name: "Teacher Tools",
+    description: "ILAW lesson plan maker, a PowerPoint maker that downloads a real .pptx, and a live quiz game with a join code and leaderboard.",
+    tags: ["AskReyel app", "JavaScript"],
+    category: "school",
+    icon: "",
+    grad: "#eab308,#a16207",
+    live: "https://school-hub-ten-orcin.vercel.app/teachertools/",
+    code: "https://github.com/Reyel-boop/school-hub",
+  },
+  {
+    name: "IPCR · LAC · Test Bank",
+    description: "Teacher performance and growth: IPCR with self and rater ratings, LAC sessions with attendance and certificates, and a shared test bank with item analysis.",
+    tags: ["AskReyel app", "JavaScript"],
+    category: "school",
+    icon: "",
+    grad: "#ec4899,#831843",
+    live: "https://school-hub-ten-orcin.vercel.app/rpms/",
+    code: "https://github.com/Reyel-boop/school-hub",
+  },
+  {
+    name: "Accounting System",
+    description: "School finances: MOOE, canteen and other funds; collections and disbursements; fund requests with Principal approval; and monthly cash-flow reports.",
+    tags: ["AskReyel app", "JavaScript"],
+    category: "school",
+    icon: "",
+    grad: "#6366f1,#312e81",
+    live: "https://school-hub-ten-orcin.vercel.app/accounting/",
+    code: "https://github.com/Reyel-boop/school-hub",
+  },
+  {
+    name: "Cashiering System",
+    description: "Official receipts (cash, GCash, bank), end-of-day closing, and remittances sent straight to the Accounting System.",
+    tags: ["AskReyel app", "JavaScript"],
+    category: "school",
+    icon: "",
+    grad: "#22c55e,#14532d",
+    live: "https://school-hub-ten-orcin.vercel.app/cashiering/",
+    code: "https://github.com/Reyel-boop/school-hub",
+  },
+  {
+    name: "HR",
+    description: "Human resources: employee 201 files, leave applications with Principal approval, leave credits, Certificates of Employment and Service Records.",
+    tags: ["AskReyel app", "JavaScript"],
+    category: "school",
+    icon: "",
+    grad: "#14b8a6,#134e4a",
+    live: "https://school-hub-ten-orcin.vercel.app/hr/",
+    code: "https://github.com/Reyel-boop/school-hub",
+  },
+  {
+    name: "Property Inventory System",
+    description: "Property custodian system: school equipment and supplies, property numbers and labels, issuance to employees, and inventory reports.",
+    tags: ["Web app", "Vercel"],
+    category: "school",
+    icon: "icons/property-inventory.svg",
+    live: "https://svnhs-property.vercel.app",
+    code: "",
+  },
+  {
+    name: "JHS Lab Kiosk",
+    description: "Computer lab kiosk: learners time in and out of the JHS computer lab, and teachers see who used which PC and when.",
+    tags: ["Web app", "Vercel"],
+    category: "school",
+    icon: "",
+    grad: "#3b82f6,#1d4ed8",
+    live: "https://jhs-complab.vercel.app",
+    code: "",
   },
   {
     name: "BLESS PRAISE Portal",
@@ -87,12 +236,13 @@ const projects = [
   },
   {
     name: "CampusShield Pro",
-    description: "Landing page for a campus gate and student log system.",
-    tags: ["HTML", "CSS"],
+    description: "Campus safety: QR entry terminal at the gate, learner attendance and SF2, parent messaging, an emergency console and an audit log. (The free server may take a minute to wake up.)",
+    tags: ["Web app", "Render"],
     category: "school",
     icon: "icons/campusshield.png",
-    live: "https://reyel-boop.github.io/campusshieldprolandingpage/",
-    code: "https://github.com/Reyel-boop/campusshieldprolandingpage",
+    live: "https://campusshieldpro.onrender.com",
+    code: "https://reyel-boop.github.io/campusshieldprolandingpage/",
+    codeLabel: "Landing page",
   },
   {
     name: "SVNHS Senior High Strands",
@@ -160,7 +310,8 @@ function host(url) {
 
 function iconHtml(p) {
   if (p.icon) return `<img class="icon" src="${p.icon}" alt="" width="44" height="44" loading="lazy">`;
-  return `<span class="icon letter" aria-hidden="true">${p.name[0]}</span>`;
+  const bg = p.grad ? ` style="background:linear-gradient(135deg,${p.grad})"` : "";
+  return `<span class="icon letter"${bg} aria-hidden="true">${p.name[0]}</span>`;
 }
 
 function renderProjects(filter) {
@@ -180,7 +331,7 @@ function renderProjects(filter) {
         <div class="tags">${p.tags.map((t) => `<span class="tag">${t}</span>`).join("")}</div>
         <div class="links">
           <a href="${p.live}" target="_blank" rel="noopener">${host(p.live)} ↗</a>
-          ${p.code ? `<a class="code" href="${p.code}" target="_blank" rel="noopener">Code</a>` : ""}
+          ${p.code ? `<a class="code" href="${p.code}" target="_blank" rel="noopener">${p.codeLabel || "Code"}</a>` : ""}
         </div>
       </article>`
     )
