@@ -266,6 +266,16 @@ const projects = [
     featured: true,
   },
   {
+    name: "Loan Tracker",
+    description: "Tracks loans, balances and late payments, with automatic reminders before and after the due date. Demo with sample data only; no real emails are sent.",
+    tags: ["JavaScript", "Automation", "Demo"],
+    category: "business",
+    icon: "",
+    grad: "#1f5eff,#1d2433",
+    live: "https://reyel-boop.github.io/loan-tracker-demo/",
+    code: "https://github.com/Reyel-boop/loan-tracker-demo",
+  },
+  {
     name: "Hatod Bai!",
     description: "Ride-hailing and padala app: motorcycle, pedicab, car and delivery bookings.",
     tags: ["Web app", "Vercel"],
